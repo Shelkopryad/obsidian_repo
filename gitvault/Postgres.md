@@ -1,0 +1,3 @@
+[[Scripts]]
+
+Some Postgres scripts
